@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
-    "@tanstack/react-query": "^5.108.4",
+    "@tanstack/react-query": "^5.108.7",
     "lucide-react": "^1.92.0",
     "qr-scanner": "^1.4.2",
     "qrcode": "^1.5.4",
